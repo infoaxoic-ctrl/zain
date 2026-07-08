@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Kaamyab",
+    "slug": "kaamyab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F0F2F5",
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.kaamyab.app" },
+    "android": {
+      "package": "com.kaamyab.app",
+      "adaptiveIcon": { "backgroundColor": "#1877F2" }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "Kaamyab",
+      "shortName": "Kaamyab",
+      "lang": "en",
+      "themeColor": "#1877F2",
+      "backgroundColor": "#F0F2F5",
+      "description": "Find trusted skilled workers near you \u2014 or find work \u2014 with Kaamyab.",
+      "display": "standalone",
+      "orientation": "portrait",
+      "startUrl": "/"
+    }
+  }
+}
